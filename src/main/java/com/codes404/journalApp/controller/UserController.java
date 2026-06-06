@@ -1,6 +1,6 @@
 package com.codes404.journalApp.controller;
 
-import com.codes404.api.response.WeatherResponse;
+import com.codes404.journalApp.api.response.WeatherResponse;
 import com.codes404.journalApp.entity.User;
 import com.codes404.journalApp.services.UserService;
 import com.codes404.journalApp.services.WeatherService;

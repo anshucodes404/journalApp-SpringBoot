@@ -1,4 +1,4 @@
-package com.codes404.api.response;
+package com.codes404.journalApp.api.response;
 
 import java.util.ArrayList;
 

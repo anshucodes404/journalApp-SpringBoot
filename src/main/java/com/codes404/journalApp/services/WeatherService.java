@@ -7,7 +7,7 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Component;
 import org.springframework.web.client.RestTemplate;
 
-import com.codes404.api.response.WeatherResponse;
+import com.codes404.journalApp.api.response.WeatherResponse;
 import com.codes404.journalApp.cache.AppCache;
 
 import lombok.NonNull;
